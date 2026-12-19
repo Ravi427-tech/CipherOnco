@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #F8FAFC;
+  color: #1E293B;
+  font-family: 'Inter', sans-serif;
+}
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+
+  .doctor-slip-print-target,
+  .doctor-slip-print-target * {
+    visibility: visible !important;
+  }
+
+  .doctor-slip-print-target {
+    position: absolute !important;
+    inset: 0 auto auto 0 !important;
+    width: 100% !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    color: #111827 !important;
+    background: white !important;
+  }
+
+  .doctor-slip-print-action {
+    display: none !important;
+  }
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: 'Poppins', sans-serif;
+}
+
+.app-shell {
+  color: #312c24;
+  background: #f5f0e6;
+}
+
+.workspace-content {
+  background: #f5f0e6;
+}
+
+.app-header,
+.app-sidebar,
+.app-footer {
+  color: #312c24;
+  background: #eee6d7;
+}
+
+.app-header {
+  border-bottom: 1px solid #d8cdbb;
+}
+
+.app-sidebar {
+  border-color: #d8cdbb;
+}
+
+.app-footer {
+  border-color: #d8cdbb;
+  color: #6c6253;
+}
+
+.app-header > div > div:first-child h1,
+.app-header > div > div:last-child button span span:first-child {
+  color: #312c24;
+}
+
+.app-header > div > div:first-child p,
+.app-header > div > div:last-child button span span:last-child {
+  color: #746956;
+}
+
+.app-header > div > div:nth-child(2) button:not([class*="bg-blue-600"]):not([class*="bg-emerald-600"]):not([class*="bg-purple-600"]) {
+  color: #5f574b;
+}
+
+.app-header > div > div:nth-child(2) button:not([class*="bg-blue-600"]):not([class*="bg-emerald-600"]):not([class*="bg-purple-600"]):hover {
+  color: #27231d;
+  background: #e4dac8;
+}
+
+.app-header > div > div:last-child > div:has(> select) {
+  background: #f8f4eb;
+  border-color: #d8cdbb;
+}
+
+.app-header select {
+  color: #312c24;
+}
+
+.app-header select option {
+  color: #312c24;
+  background: #f8f4eb;
+}
+
+.app-sidebar nav > button:not(.bg-blue-600\/20):not(.bg-emerald-600\/20):not(.bg-purple-600\/20),
+.app-sidebar > div:last-child > button {
+  color: #6c6253;
+}
+
+.app-sidebar nav > button:not(.bg-blue-600\/20):not(.bg-emerald-600\/20):not(.bg-purple-600\/20):hover,
+.app-sidebar > div:last-child > button:hover {
+  color: #312c24;
+  background: #e4dac8;
+}
+
+.login-page {
+  color: #312c24;
+  background: #f5f0e6;
+}
+
+.login-card {
+  color: #312c24;
+  background: #fffdf8;
+  border: 1px solid #d8cdbb;
+}
+
+.login-card h1,
+.login-card h2 {
+  color: #312c24;
+}
+
+.login-card p:not([role="alert"]),
+.login-card label,
+.login-card legend {
+  color: #62594c;
+}
+
+.login-card input {
+  color: #312c24;
+  background: #fffdf8;
+  border-color: #d1c5b2;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #eee6d7;
+}
+::-webkit-scrollbar-thumb {
+  background: #c9bda9;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #aa9b84;
+}
+
+/* Pulse Animation for Live Status */
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
