@@ -1,0 +1,62 @@
+[
+  {
+    "key_bits": 128,
+    "keygen_ms": 0.835,
+    "enc_per_client_12d_ms": 0.765,
+    "agg_5clients_12d_ms": 0.032,
+    "dec_12d_ms": 0.827,
+    "plaintext_bytes_12d": 48,
+    "ciphertext_bytes_12d": 384,
+    "expansion_factor": 8.0,
+    "max_abs_err": 2.19e-07,
+    "est_enc_1k_ms": 63.8
+  },
+  {
+    "key_bits": 256,
+    "keygen_ms": 1.956,
+    "enc_per_client_12d_ms": 4.887,
+    "agg_5clients_12d_ms": 0.0896,
+    "dec_12d_ms": 4.035,
+    "plaintext_bytes_12d": 48,
+    "ciphertext_bytes_12d": 768,
+    "expansion_factor": 16.0,
+    "max_abs_err": 2.19e-07,
+    "est_enc_1k_ms": 407.3
+  },
+  {
+    "key_bits": 512,
+    "keygen_ms": 11.487,
+    "enc_per_client_12d_ms": 22.473,
+    "agg_5clients_12d_ms": 0.5706,
+    "dec_12d_ms": 23.37,
+    "plaintext_bytes_12d": 48,
+    "ciphertext_bytes_12d": 1536,
+    "expansion_factor": 32.0,
+    "max_abs_err": 2.19e-07,
+    "est_enc_1k_ms": 1872.7
+  },
+  {
+    "key_bits": 1024,
+    "keygen_ms": 75.955,
+    "enc_per_client_12d_ms": 142.594,
+    "agg_5clients_12d_ms": 0.6286,
+    "dec_12d_ms": 139.782,
+    "plaintext_bytes_12d": 48,
+    "ciphertext_bytes_12d": 3072,
+    "expansion_factor": 64.0,
+    "max_abs_err": 2.19e-07,
+    "est_enc_1k_ms": 11882.8
+  },
+  {
+    "key_bits": 2048,
+    "keygen_ms": 570.648,
+    "enc_per_client_12d_ms": 1014.272,
+    "agg_5clients_12d_ms": 2.5403,
+    "dec_12d_ms": 1028.292,
+    "plaintext_bytes_12d": 48,
+    "ciphertext_bytes_12d": 6144,
+    "expansion_factor": 128.0,
+    "max_abs_err": 2.19e-07,
+    "est_enc_1k_ms": 84522.6
+  }
+]
